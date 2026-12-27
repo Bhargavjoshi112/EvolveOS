@@ -9,6 +9,10 @@ EvolveOS is an AI-powered, gamified habit tracking and personal productivity pla
 
 Unlike traditional habit trackers that focus on rigid streaks, EvolveOS encourages continuous improvement through a futuristic personal dashboard, experience points (XP), adaptive habit tracking, and personalized AI-powered guidance.
 
+## Target Users
+
+EvolveOS is designed for students, working professionals, fitness enthusiasts, and individuals seeking to build sustainable habits, improve productivity, and achieve long-term personal growth without the pressure of rigid streak-based tracking.
+
 ## Planned Features
 
 - **Habit Management:** Create, customize, and track daily habits.
